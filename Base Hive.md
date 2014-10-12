@@ -3,8 +3,8 @@
 First we need to make the Arduino Ethernet Board ready to receive code, actuators and sensors. In this project we try to minimize the needed equipment, thus a spare Arduino will be used as an ISP programmer to program the eternet board with a bootloader so it can receive sketches over the eternet cable. 
 
 * How to make your Arduino an ISP programmer: [Tutorial on Arduino.cc](http://arduino.cc/en/Tutorial/ArduinoISP)
-* How to program your Arduino Ethernet Board with an ISP programmer [Tutorial on Arduino.cc](http://arduino.cc/en/Hacking/Programmer)
 * How to upload sketches over the network to your Ethernet Board: [Tutorial on Freetronics](http://www.freetronics.com/pages/how-to-upload-a-sketch-to-your-arduino-via-a-network#.VDpvh606N2M)
+* If an error 'out of sync' pops up when burning the bootloader on your ethernet board: [add a capacitator](http://playground.arduino.cc/Main/DisablingAutoResetOnSerialConnection)
 
 ## Database setup
 
