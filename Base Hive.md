@@ -4,6 +4,7 @@ First we need to make the Arduino Ethernet Board ready to receive code, actuator
 
 * How to make your Arduino an ISP programmer: [Tutorial on Arduino.cc](http://arduino.cc/en/Tutorial/ArduinoISP)
 * How to program your Arduino Ethernet Board with an ISP programmer [Tutorial on Arduino.cc](http://arduino.cc/en/Hacking/Programmer)
+* How to upload sketches over the network to your Ethernet Board: [Tutorial on Freetronics](http://www.freetronics.com/pages/how-to-upload-a-sketch-to-your-arduino-via-a-network#.VDpvh606N2M)
 
 ## Database setup
 
