@@ -4,6 +4,8 @@ First we need to make the Arduino Ethernet Board ready to receive code, actuator
 ### Setting up your Arduino Uno as ISP programmer
 source: How to make your Arduino an ISP programmer: [Tutorial on Arduino.cc](http://arduino.cc/en/Tutorial/ArduinoISP)
 * If an error 'out of sync' pops up when burning the bootloader on your ethernet board: [add a capacitator](http://playground.arduino.cc/Main/DisablingAutoResetOnSerialConnection)
+## Using an Arduino Yun/Raspberry Pi
+option to use an arduino yun (has an on-board linux computer to do the math), or maybe use a raspberry pi
 
 
 ### Setting the bootloader on the Ethernet board
