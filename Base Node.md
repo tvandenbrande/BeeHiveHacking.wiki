@@ -20,4 +20,5 @@ Settings:
 
 ## Receiving data
 ### Using radio signals
+[tutorial](http://winavr.scienceprog.com/example-avr-projects/running-tx433-and-rx433-rf-modules-with-avr-microcontrollers.html)
 ### Using an Xbee module
