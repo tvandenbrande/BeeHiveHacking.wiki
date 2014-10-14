@@ -11,12 +11,10 @@ option to use an arduino yun (has an on-board linux computer to do the math), or
 ### Setting the bootloader on the Ethernet board
 How to upload sketches over the network to your Ethernet Board: [Tutorial on Freetronics](http://www.freetronics.com/pages/how-to-upload-a-sketch-to-your-arduino-via-a-network#.VDpvh606N2M)
 Settings:
-Ipv4 adress:192.168.0.128
-broadcast adress: 192.168.0.255
-subnet mastk: 255.255.255.0
-default route: 192.168.0.1
-primary DNS: 195.130.130.1
-secondary dns: 195.130.131.1
+* Gateway adress: [How to determine your gateway adress](http://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/)
+* Subnet mask: 255.255.255.0
+* ip adress of arduino: must be a static adress: connect a ethernet cable to your computer and check the ip adress. This is the one you need.
+* mac adress: ????
 
 ## Database setup
 
