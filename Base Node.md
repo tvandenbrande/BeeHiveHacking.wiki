@@ -14,7 +14,7 @@ Settings:
 * Gateway adress: [How to determine your gateway adress](http://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/)
 * Subnet mask: 255.255.255.0
 * ip adress of arduino: must be a static adress: connect a ethernet cable to your computer and check the ip adress. This is the one you need.
-* mac adress: ????
+* mac adress: "As long as you only have one Arduino on your network you can use the default bootloader MAC address. Otherwise make sure you, say, increment the last digit of the default MAC address by one for each Arduino you add to your network."
 
 ## Database setup
 
