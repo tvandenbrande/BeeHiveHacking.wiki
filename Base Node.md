@@ -57,4 +57,7 @@ Plot.ly allows for 10 private data files and public realtime plotting [plot.ly](
    * ownership of data
    * how to implement warnings on the data
 
+### Option 4: switching to Raspberry Pi
+If a raspberry Pi will be used as webserver (possible if # of visitors stays limited), one can add a data storage to it and let all the post-processing be done by the raspberry Pi. [tutorial](http://www.instructables.com/id/Raspberry-Pi-Web-Server/)
+
 
