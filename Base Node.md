@@ -34,9 +34,21 @@ Another option is to use Xbee to transfer the data (larger range)
 * Advantages: 
    * basic implementation doesn't require much programming skills
    * most webhosting offers MySQL databases and a php server
-* disadvantages: 
+* Disadvantages: 
    * postprocessing also in php?
    * Issues with security requires strong php programming skills
    * The delay between two readings is the sum of the “interval” value (10,000 = 10 seconds) and the sum of all the time it took to read the sensors and send the data to the server. You might even need a more advanced timing mechanism if you prefer exact timing – the Arduino does not have a realtime clock so either you have to register a starting time and/or add additional hardware to get a real clock.
+
+### Option 2: using the microSD card
+* [tutorial](http://stratigrafia.org/blog/entries/2013-01-13.html): only about storing data, not about using the ethernet to upload the data
+* Advantages:
+   * if ethernet connection get's lost, data is still stored and not lost
+   * data can be stored in any text format
+* Disadvantages:
+   * limited by the SD-card size or the upload interval
+   * not yet any insight in uploading (how to do this with arduino)
+
+### Option 3: using a custom made api to send data to
+Not much information on this one.
 
 
