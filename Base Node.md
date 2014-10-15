@@ -29,8 +29,13 @@ Another option is to use Xbee to transfer the data (larger range)
 * Q1: How will the database be made? In what form is data stored?
 * Q2: How do we upload the data from different hives?
 
-### Possible answers
-* A1: 
-   * option 1: MySQL database and php page to post data: [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). Advantages: easy to implement, disadvantages: postprocessing and security will be difficult. 
+### Option 1: Pushing data to a MySQL database with php parameters
+* [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). 
+* Advantages: 
+   * easy to implement
+* disadvantages: 
+   * postprocessing also in php?
+   * Issues with security requires strong php programming skills
+   * The delay between two readings is the sum of the “interval” value (10,000 = 10 seconds) and the sum of all the time it took to read the sensors and send the data to the server. You might even need a more advanced timing mechanism if you prefer exact timing – the Arduino does not have a realtime clock so either you have to register a starting time and/or add additional hardware to get a real clock.
 
 
