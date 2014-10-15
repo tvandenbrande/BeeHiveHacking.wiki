@@ -1,14 +1,36 @@
-### ordering arduinos
-http://www.ebay.com/itm/SainSmart-UNO-R3-Board-ATmega328P-ATmega16U2-Free-USB-Cable-For-Arduino-/300948763268?pt=LH_DefaultDomain_0&hash=item4611f1b284
+## Arduino Uno board
+[Good option for Arduino base board](http://www.ebay.com/itm/SainSmart-UNO-R3-Board-ATmega328P-ATmega16U2-Free-USB-Cable-For-Arduino-/300948763268?pt=LH_DefaultDomain_0&hash=item4611f1b284) (€ 6.56)
 
 ## Components
 ### Sensors
-* relative humidity: [DHT11 sensor](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino-good-/261474682300) (€ 6.95) or DHT22 sensor (only improves accuracy for T)
+* relative humidity: [DHT11 sensor](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino-good-/261474682300) (€ 2.35 - € 6.95) or DHT22 sensor (only improves accuracy for T)
 * temperature: [Thermistor](https://iprototype.nl/products/components/sensors/thermistor) (€ 0.75) | [waterproof tmp sensor](https://iprototype.nl/products/components/sensors/waterproof-tmp-sensor-10k) (€ 2.20) | [DS18B20 Digital temp sensor](https://iprototype.nl/products/components/sensors/waterproof-DS18B20-digital-temp-sensor) (€ 6.95)
-* weight: 
+* weight: 4 pcs x 50Kg Body Load Cell Weighing Sensor Resistance strain Half-bridge Total (eBay) (€ 6.18)
 * sound: [Electrect microfoon](https://iprototype.nl/products/components/sensors/electret-microphone) (€ 1.10)
 
 ### Communication
 
 ## Possible improvements
-* Using a realtime clock: [tutorial](http://www.instructables.com/id/Real-Time-Clock-DS1302/)
+* Using a realtime clock: [tutorial](http://www.instructables.com/id/Real-Time-Clock-DS1302/) | [eBay](http://www.ebay.com/itm/DS3231-AT24C32-IIC-module-precision-Real-time-clock-module-memory-module-Arduino-/400503978923?pt=LH_DefaultDomain_0&hash=item5d3fe5bbab) (€ 1.17)
+
+## Cost
+### Basic Hive Node
+* 1 x Arduino Uno: € 6.56
+* 1 x DHT11: € 2.35
+* 2 x Thermistor: € 1.50
+* 1 x waterproof tmp sensor: € 2.20
+* 1 x Electret mic: € 1.10
+* 1 x weight sensors: € 6.18
+* 1 x rF transmittor: € 3.95
+
+total cost: € 23.84 (without resistances, capacitators, wires, ...)
+
+### Improved Hive Node
+* 1 x Basic Hive Node: € 23.84
+* 1 x real time clock: € 1.17
+* 1 x weather station: 
+   * 1 x DHT11: € 2.35
+   * 1 x waterproof tmp sensor: € 2.20
+   * 1 x rain sensor: € ???
+
+total cost: € 28.39
