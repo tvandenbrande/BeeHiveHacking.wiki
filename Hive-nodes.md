@@ -9,6 +9,10 @@
 * sound: [Electrect microfoon](https://iprototype.nl/products/components/sensors/electret-microphone) (€ 1.10)
 
 ### Communication
+* RF transmittor: add link here
+
+### Power
+Look into power consumption of the hive node (calculate an estimate). Can this be delivered by batteries and/or solar pv panels?
 
 ## Possible improvements
 * Using a realtime clock: [tutorial](http://www.instructables.com/id/Real-Time-Clock-DS1302/) | [eBay](http://www.ebay.com/itm/DS3231-AT24C32-IIC-module-precision-Real-time-clock-module-memory-module-Arduino-/400503978923?pt=LH_DefaultDomain_0&hash=item5d3fe5bbab) (€ 1.17)
