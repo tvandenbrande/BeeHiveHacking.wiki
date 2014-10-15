@@ -30,7 +30,7 @@ Another option is to use Xbee to transfer the data (larger range)
 * Q2: How do we upload the data from different hives?
 
 ### Option 1: Pushing data to a MySQL database with php parameters
-* [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). 
+Pushing data through a php-form and adding it this way to the MySQL database: [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). 
 * Advantages: 
    * basic implementation doesn't require much programming skills
    * most webhosting offers MySQL databases and a php server
@@ -40,7 +40,7 @@ Another option is to use Xbee to transfer the data (larger range)
    * The delay between two readings is the sum of the “interval” value (10,000 = 10 seconds) and the sum of all the time it took to read the sensors and send the data to the server. You might even need a more advanced timing mechanism if you prefer exact timing – the Arduino does not have a realtime clock so either you have to register a starting time and/or add additional hardware to get a real clock.
 
 ### Option 2: using the microSD card
-* [tutorial](http://stratigrafia.org/blog/entries/2013-01-13.html): only about storing data, not about using the ethernet to upload the data
+The SD-card on the Ethernet board is used to temporarly store the data. Once in a while the data is uploaded to a server. The [tutorial](http://stratigrafia.org/blog/entries/2013-01-13.html) is only about storing data, not about using the ethernet to upload the data
 * Advantages:
    * if ethernet connection get's lost, data is still stored and not lost
    * data can be stored in any text format
@@ -49,6 +49,12 @@ Another option is to use Xbee to transfer the data (larger range)
    * not yet any insight in uploading (how to do this with arduino)
 
 ### Option 3: using a custom made api to send data to
-Not much information on this one. Possible point to start is [plot.ly](https://plot.ly/workshop/)
+Plot.ly allows for 10 private data files and public realtime plotting [plot.ly](https://plot.ly/workshop/).
+* Advantages: 
+   * real time plotting is included
+   * easy to implement (good tutorials)
+* Disadvantages:
+   * ownership of data
+   * how to implement warnings on the data
 
 
