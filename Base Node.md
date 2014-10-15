@@ -32,7 +32,8 @@ Another option is to use Xbee to transfer the data (larger range)
 ### Option 1: Pushing data to a MySQL database with php parameters
 * [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). 
 * Advantages: 
-   * easy to implement
+   * basic implementation doesn't require much programming skills
+   * most webhosting offers MySQL databases and a php server
 * disadvantages: 
    * postprocessing also in php?
    * Issues with security requires strong php programming skills
