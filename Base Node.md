@@ -25,6 +25,12 @@ Works up to 150m distance.
 Another option is to use Xbee to transfer the data (larger range)
 
 ## Database setup
-1. Q: How will the database be made? In what form is data stored?
-2. Q: How do we upload the data from different hives?
+### Questions to consider
+* Q1: How will the database be made? In what form is data stored?
+* Q2: How do we upload the data from different hives?
+
+### Possible answers
+* A1: 
+   * option 1: MySQL database and php page to post data: [tutorial](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/). Advantages: easy to implement, disadvantages: postprocessing and security will be difficult. 
+
 
