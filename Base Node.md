@@ -20,5 +20,7 @@ Settings:
 
 ## Receiving data
 ### Using radio signals
-[tutorial](http://winavr.scienceprog.com/example-avr-projects/running-tx433-and-rx433-rf-modules-with-avr-microcontrollers.html)
+* [tutorial](http://winavr.scienceprog.com/example-avr-projects/running-tx433-and-rx433-rf-modules-with-avr-microcontrollers.html)
+* [tutorial with pics](http://letsmakerobots.com/content/arduino-rf-communication-using-rx-tx-link-modules)
+* about choosing a voltage (rf works with 2-12 volts)
 ### Using an Xbee module
