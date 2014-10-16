@@ -1,5 +1,7 @@
 ## Arduino Uno board
-[Good option for Arduino base board](http://www.ebay.com/itm/SainSmart-UNO-R3-Board-ATmega328P-ATmega16U2-Free-USB-Cable-For-Arduino-/300948763268?pt=LH_DefaultDomain_0&hash=item4611f1b284) (€ 6.56)
+* [Good option for Arduino base board](http://www.ebay.com/itm/SainSmart-UNO-R3-Board-ATmega328P-ATmega16U2-Free-USB-Cable-For-Arduino-/300948763268?pt=LH_DefaultDomain_0&hash=item4611f1b284) (€ 6.56): easy to do
+* [Build your own arduino from ATmega328P chip](http://www.instructables.com/id/Build-Your-Own-Arduino/) (€ 1.50 + resistors/capacitors): less power consumption
+
 
 ## Components
 ### Sensors
