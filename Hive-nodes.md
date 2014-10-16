@@ -14,6 +14,9 @@
 ### Power
 Look into power consumption of the hive node (calculate an estimate). Can this be delivered by batteries and/or solar pv panels?
 
+* Interesting article on choice of power for arduino: [on homeautomation.org](http://www.homautomation.org/2014/04/03/best-ways-to-power-a-arduino-according-to-your-need/)
+* reduce power consumption by only using the chip and not the full board: [article on homeautomation.org](http://www.homautomation.org/2014/03/06/running-atmega328-in-a-standalone-mode-without-arduino-shield/)
+
 ## Possible improvements
 * Using a realtime clock: [tutorial](http://www.instructables.com/id/Real-Time-Clock-DS1302/) | [eBay](http://www.ebay.com/itm/DS3231-AT24C32-IIC-module-precision-Real-time-clock-module-memory-module-Arduino-/400503978923?pt=LH_DefaultDomain_0&hash=item5d3fe5bbab) (€ 1.17)
 
