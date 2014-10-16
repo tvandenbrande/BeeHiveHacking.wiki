@@ -18,6 +18,7 @@ Look into power consumption of the hive node (calculate an estimate). Can this b
 
 * Interesting article on choice of power for arduino: [on homeautomation.org](http://www.homautomation.org/2014/04/03/best-ways-to-power-a-arduino-according-to-your-need/)
 * reduce power consumption by only using the chip and not the full board: [article on homeautomation.org](http://www.homautomation.org/2014/03/06/running-atmega328-in-a-standalone-mode-without-arduino-shield/). Additional advantage: chip costs about [€ 1.50 on eBay ](http://www.ebay.com/itm/ATmega328P-PU-with-Arduino-UNO-bootloader-ATMEL-Hot-Sale-/171502329424?pt=LH_DefaultDomain_0&hash=item27ee55de50)
+* Running your arduino on batteries for over a year: [article](http://hwstartup.wordpress.com/2013/04/15/how-to-run-an-arduino-clone-on-aa-batteries-for-over-a-year-part-2/)
 
 ## Possible improvements
 * Using a realtime clock: [tutorial](http://www.instructables.com/id/Real-Time-Clock-DS1302/) | [eBay](http://www.ebay.com/itm/DS3231-AT24C32-IIC-module-precision-Real-time-clock-module-memory-module-Arduino-/400503978923?pt=LH_DefaultDomain_0&hash=item5d3fe5bbab) (€ 1.17)
