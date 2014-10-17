@@ -1,6 +1,9 @@
 ## Measurements
+An interesting article of a guy who build this and is selling it can be found here: [manylabs.org](https://www.manylabs.org/docs/project/weatherStation/)
+
 ### Temperature
-Measure temperature in the shade, shielded from sunlight
+Measure temperature in the shade, shielded from sunlight.
+* temperature sensor: make a comparison between sensors
 
 ### Humidity
 determine to use a dht11 or dht22 or another option
@@ -10,6 +13,10 @@ Additional measurements to figure out. How to destinguish between long- and shor
 
 ### wind speed
 Building a wind vane: [instructables.com](http://www.instructables.com/id/Arduino-Wind-Chill-Machine/)
+parts to design and cut with lasercutter (or make out of standard hardware items):
+* an anometer (three cups that can rotate)
+* a vane that alligns itself with wind direction
+* a pole to stand on
 
 ### Rainfall intensity
 * [droplet counter](http://forum.arduino.cc/index.php?topic=89893.0)
