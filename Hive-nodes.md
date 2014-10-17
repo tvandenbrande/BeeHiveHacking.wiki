@@ -11,7 +11,7 @@
 * sound: [Electrect microfoon](https://iprototype.nl/products/components/sensors/electret-microphone) (€ 1.10)
 
 ### Communication
-* RF transmittor: add link here
+* RF transmittor: concept well explained, used other parts [homeautomation.org](http://www.homautomation.org/2014/09/26/internet-of-things-measure-environnement-data-with-arduino-and-push-it-to-the-web-via-raspberry-pi-and-nrf24l01/)
 
 ### Power
 Look into power consumption of the hive node (calculate an estimate). Can this be delivered by batteries and/or solar pv panels?
