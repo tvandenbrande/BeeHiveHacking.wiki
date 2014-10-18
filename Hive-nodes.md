@@ -9,6 +9,7 @@
 * temperature: [Thermistor](https://iprototype.nl/products/components/sensors/thermistor) (€ 0.75) | [waterproof tmp sensor](https://iprototype.nl/products/components/sensors/waterproof-tmp-sensor-10k) (€ 2.20) | [DS18B20 Digital temp sensor](https://iprototype.nl/products/components/sensors/waterproof-DS18B20-digital-temp-sensor) (€ 6.95)
 * weight: 4 pcs x 50Kg Body Load Cell Weighing Sensor Resistance strain Half-bridge Total (eBay) (€ 6.18)
 * sound: [Electrect microfoon](https://iprototype.nl/products/components/sensors/electret-microphone) (€ 1.10)
+* sensor protection: [in the wooden honey-frames](http://hivetool.org/w/index.php?title=File:Sensor_protection1.jpg)
 
 ### Communication
 * RF transmittor: concept well explained, used other parts [homeautomation.org](http://www.homautomation.org/2014/09/26/internet-of-things-measure-environnement-data-with-arduino-and-push-it-to-the-web-via-raspberry-pi-and-nrf24l01/)
