@@ -21,6 +21,7 @@ parts to design and cut with lasercutter (or make out of standard hardware items
 ### Rainfall intensity
 * [droplet counter](http://forum.arduino.cc/index.php?topic=89893.0)
 * [acoustic sensors](http://ateneo.edu/sites/default/file/Rainfall%20Monitoring%20Using%20Acoustic%20Sensors.pdf)
+* [TU Delft sensor](http://www.tudelft.nl/en/current/latest-news/article/detail/goedkope-regenmeter-luistert-naar-de-regen/)
 * [home build tipping bucket](http://www.meteocal.in/rain_instr.php), | [schematics](http://park18.wakwak.com/~weather/archive/RainGauge.htm) | [instructables.com](http://www.instructables.com/id/Arduino-Weather-Station-Part3-Rain/)
    * 3d printed tipping bucket: [thingverse](http://www.thingiverse.com/thing:85045)
    * on the hall effect: [arduino.cc](http://playground.arduino.cc/Code/HallEffect)
